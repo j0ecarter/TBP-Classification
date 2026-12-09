@@ -1,0 +1,133 @@
+S1 E1 logreg     none (   1 s)  N=1: bal 0.652 rest-false 0.038  N=5: bal 0.667 rest-false 0.035
+S1 E1 logreg balanced (   1 s)  N=1: bal 0.685 rest-false 0.251  N=5: bal 0.693 rest-false 0.229
+S1 E1    svm     none (   4 s)  N=1: bal 0.693 rest-false 0.035  N=5: bal 0.703 rest-false 0.033
+S1 E1    svm balanced (   6 s)  N=1: bal 0.730 rest-false 0.201  N=5: bal 0.749 rest-false 0.162
+S2 E1 logreg     none (   1 s)  N=1: bal 0.667 rest-false 0.072  N=5: bal 0.690 rest-false 0.058
+S2 E1 logreg balanced (   2 s)  N=1: bal 0.687 rest-false 0.403  N=5: bal 0.714 rest-false 0.379
+S2 E1    svm     none (   5 s)  N=1: bal 0.715 rest-false 0.051  N=5: bal 0.737 rest-false 0.043
+S2 E1    svm balanced (   9 s)  N=1: bal 0.741 rest-false 0.306  N=5: bal 0.766 rest-false 0.289
+S3 E1 logreg     none (   1 s)  N=1: bal 0.649 rest-false 0.111  N=5: bal 0.661 rest-false 0.103
+S3 E1 logreg balanced (   2 s)  N=1: bal 0.701 rest-false 0.482  N=5: bal 0.721 rest-false 0.455
+S3 E1    svm     none (   5 s)  N=1: bal 0.626 rest-false 0.122  N=5: bal 0.626 rest-false 0.113
+S3 E1    svm balanced (  10 s)  N=1: bal 0.700 rest-false 0.431  N=5: bal 0.717 rest-false 0.400
+S4 E1 logreg     none (   2 s)  N=1: bal 0.488 rest-false 0.126  N=5: bal 0.510 rest-false 0.111
+S4 E1 logreg balanced (   2 s)  N=1: bal 0.521 rest-false 0.678  N=5: bal 0.555 rest-false 0.644
+S4 E1    svm     none (   7 s)  N=1: bal 0.541 rest-false 0.123  N=5: bal 0.560 rest-false 0.096
+S4 E1    svm balanced (  11 s)  N=1: bal 0.601 rest-false 0.516  N=5: bal 0.633 rest-false 0.486
+S5 E1 logreg     none (   3 s)  N=1: bal 0.711 rest-false 0.045  N=5: bal 0.717 rest-false 0.038
+S5 E1 logreg balanced (   2 s)  N=1: bal 0.781 rest-false 0.491  N=5: bal 0.795 rest-false 0.477
+S5 E1    svm     none (   4 s)  N=1: bal 0.714 rest-false 0.023  N=5: bal 0.719 rest-false 0.022
+S5 E1    svm balanced (  11 s)  N=1: bal 0.777 rest-false 0.400  N=5: bal 0.794 rest-false 0.343
+S1 E2 logreg     none (   3 s)  N=1: bal 0.556 rest-false 0.042  N=5: bal 0.587 rest-false 0.038
+S1 E2 logreg balanced (   5 s)  N=1: bal 0.601 rest-false 0.418  N=5: bal 0.644 rest-false 0.399
+S1 E2    svm     none (   9 s)  N=1: bal 0.633 rest-false 0.039  N=5: bal 0.657 rest-false 0.035
+S1 E2    svm balanced (  24 s)  N=1: bal 0.684 rest-false 0.353  N=5: bal 0.717 rest-false 0.341
+S2 E2 logreg     none (   3 s)  N=1: bal 0.511 rest-false 0.078  N=5: bal 0.541 rest-false 0.064
+S2 E2 logreg balanced (   4 s)  N=1: bal 0.528 rest-false 0.614  N=5: bal 0.566 rest-false 0.569
+S2 E2    svm     none (  12 s)  N=1: bal 0.547 rest-false 0.026  N=5: bal 0.569 rest-false 0.021
+S2 E2    svm balanced (  25 s)  N=1: bal 0.601 rest-false 0.440  N=5: bal 0.636 rest-false 0.399
+S3 E2 logreg     none (   5 s)  N=1: bal 0.406 rest-false 0.082  N=5: bal 0.431 rest-false 0.061
+S3 E2 logreg balanced (   4 s)  N=1: bal 0.460 rest-false 0.735  N=5: bal 0.492 rest-false 0.719
+S3 E2    svm     none (  14 s)  N=1: bal 0.482 rest-false 0.112  N=5: bal 0.519 rest-false 0.078
+S3 E2    svm balanced (  25 s)  N=1: bal 0.551 rest-false 0.637  N=5: bal 0.594 rest-false 0.614
+S4 E2 logreg     none (   3 s)  N=1: bal 0.382 rest-false 0.056  N=5: bal 0.401 rest-false 0.044
+S4 E2 logreg balanced (   2 s)  N=1: bal 0.392 rest-false 0.465  N=5: bal 0.421 rest-false 0.408
+S4 E2    svm     none (  15 s)  N=1: bal 0.427 rest-false 0.076  N=5: bal 0.456 rest-false 0.064
+S4 E2    svm balanced (  27 s)  N=1: bal 0.453 rest-false 0.253  N=5: bal 0.477 rest-false 0.224
+S5 E2 logreg     none (   2 s)  N=1: bal 0.615 rest-false 0.016  N=5: bal 0.638 rest-false 0.014
+S5 E2 logreg balanced (   4 s)  N=1: bal 0.650 rest-false 0.295  N=5: bal 0.680 rest-false 0.255
+S5 E2    svm     none (   8 s)  N=1: bal 0.662 rest-false 0.012  N=5: bal 0.681 rest-false 0.009
+S5 E2    svm balanced (  22 s)  N=1: bal 0.683 rest-false 0.143  N=5: bal 0.706 rest-false 0.123
+S1 E3 logreg     none (   0 s)  N=1: bal 0.926 rest-false 0.016  N=5: bal 0.922 rest-false 0.014
+S1 E3 logreg balanced (   0 s)  N=1: bal 0.935 rest-false 0.078  N=5: bal 0.933 rest-false 0.069
+S1 E3    svm     none (   0 s)  N=1: bal 0.925 rest-false 0.023  N=5: bal 0.931 rest-false 0.015
+S1 E3    svm balanced (   1 s)  N=1: bal 0.929 rest-false 0.036  N=5: bal 0.933 rest-false 0.032
+S2 E3 logreg     none (   0 s)  N=1: bal 0.867 rest-false 0.043  N=5: bal 0.879 rest-false 0.033
+S2 E3 logreg balanced (   1 s)  N=1: bal 0.883 rest-false 0.185  N=5: bal 0.899 rest-false 0.173
+S2 E3    svm     none (   1 s)  N=1: bal 0.866 rest-false 0.039  N=5: bal 0.875 rest-false 0.029
+S2 E3    svm balanced (   1 s)  N=1: bal 0.886 rest-false 0.143  N=5: bal 0.910 rest-false 0.135
+S3 E3 logreg     none (   0 s)  N=1: bal 0.825 rest-false 0.119  N=5: bal 0.824 rest-false 0.113
+S3 E3 logreg balanced (   0 s)  N=1: bal 0.858 rest-false 0.413  N=5: bal 0.868 rest-false 0.409
+S3 E3    svm     none (   1 s)  N=1: bal 0.853 rest-false 0.107  N=5: bal 0.851 rest-false 0.094
+S3 E3    svm balanced (   1 s)  N=1: bal 0.900 rest-false 0.347  N=5: bal 0.907 rest-false 0.331
+S4 E3 logreg     none (   0 s)  N=1: bal 0.674 rest-false 0.274  N=5: bal 0.694 rest-false 0.248
+S4 E3 logreg balanced (   0 s)  N=1: bal 0.666 rest-false 0.630  N=5: bal 0.688 rest-false 0.622
+S4 E3    svm     none (   1 s)  N=1: bal 0.691 rest-false 0.248  N=5: bal 0.712 rest-false 0.225
+S4 E3    svm balanced (   2 s)  N=1: bal 0.732 rest-false 0.542  N=5: bal 0.758 rest-false 0.540
+S5 E3 logreg     none (   0 s)  N=1: bal 0.833 rest-false 0.046  N=5: bal 0.836 rest-false 0.035
+S5 E3 logreg balanced (   0 s)  N=1: bal 0.860 rest-false 0.284  N=5: bal 0.866 rest-false 0.248
+S5 E3    svm     none (   1 s)  N=1: bal 0.818 rest-false 0.072  N=5: bal 0.820 rest-false 0.053
+S5 E3    svm balanced (   1 s)  N=1: bal 0.855 rest-false 0.167  N=5: bal 0.867 rest-false 0.141
+
+check: N=1 vs run_all.py balanced acc, largest difference = 0.0028 (should be ~0)
+
+| Ex | Model | class_weight | N | Added delay | Balanced acc | Macro F1 | Rest false-act | Move->rest | False triggers/min |
+|---|---|---|---|---|---|---|---|---|---|
+| E1 | logreg | balanced | 1 | 0 ms | 67.5% | 58.7% | 46.1% | 4.2% | 88.5 |
+| E1 | logreg | balanced | 3 | 50 ms | 68.6% | 59.9% | 44.8% | 4.2% | 54.3 |
+| E1 | logreg | balanced | 5 | 100 ms | 69.6% | 61.0% | 43.7% | 4.6% | 41.1 |
+| E1 | logreg | balanced | 7 | 150 ms | 70.8% | 62.5% | 42.3% | 5.1% | 32.4 |
+| E1 | logreg | balanced | 9 | 200 ms | 71.8% | 63.8% | 41.5% | 5.7% | 25.7 |
+| E1 | logreg | none | 1 | 0 ms | 63.3% | 65.4% | 7.8% | 20.9% | 21.2 |
+| E1 | logreg | none | 3 | 50 ms | 64.2% | 66.5% | 7.4% | 21.3% | 12.5 |
+| E1 | logreg | none | 5 | 100 ms | 64.9% | 67.6% | 6.9% | 22.1% | 7.4 |
+| E1 | logreg | none | 7 | 150 ms | 65.4% | 68.6% | 6.5% | 23.0% | 5.3 |
+| E1 | logreg | none | 9 | 200 ms | 66.0% | 69.6% | 6.3% | 24.0% | 4.3 |
+| E1 | svm | balanced | 1 | 0 ms | 71.0% | 64.2% | 37.1% | 5.8% | 93.3 |
+| E1 | svm | balanced | 3 | 50 ms | 72.1% | 65.5% | 35.4% | 6.0% | 53.0 |
+| E1 | svm | balanced | 5 | 100 ms | 73.2% | 67.0% | 33.6% | 6.5% | 37.6 |
+| E1 | svm | balanced | 7 | 150 ms | 74.5% | 68.6% | 32.3% | 7.0% | 28.2 |
+| E1 | svm | balanced | 9 | 200 ms | 75.3% | 69.9% | 31.1% | 7.8% | 23.5 |
+| E1 | svm | none | 1 | 0 ms | 65.8% | 68.9% | 7.1% | 22.9% | 27.7 |
+| E1 | svm | none | 3 | 50 ms | 66.2% | 69.7% | 6.6% | 23.6% | 13.3 |
+| E1 | svm | none | 5 | 100 ms | 66.9% | 70.9% | 6.2% | 24.5% | 9.1 |
+| E1 | svm | none | 7 | 150 ms | 67.7% | 72.2% | 5.8% | 25.2% | 6.3 |
+| E1 | svm | none | 9 | 200 ms | 68.2% | 73.2% | 5.5% | 26.1% | 5.0 |
+| E2 | logreg | balanced | 1 | 0 ms | 52.6% | 47.3% | 50.5% | 5.8% | 93.3 |
+| E2 | logreg | balanced | 3 | 50 ms | 54.2% | 48.9% | 48.7% | 6.1% | 58.8 |
+| E2 | logreg | balanced | 5 | 100 ms | 56.0% | 50.9% | 47.0% | 6.4% | 42.7 |
+| E2 | logreg | balanced | 7 | 150 ms | 57.6% | 52.7% | 45.4% | 6.8% | 31.2 |
+| E2 | logreg | balanced | 9 | 200 ms | 59.4% | 54.7% | 43.5% | 7.3% | 27.2 |
+| E2 | logreg | none | 1 | 0 ms | 49.4% | 52.5% | 5.5% | 24.5% | 19.6 |
+| E2 | logreg | none | 3 | 50 ms | 50.6% | 53.9% | 5.0% | 25.0% | 11.6 |
+| E2 | logreg | none | 5 | 100 ms | 52.0% | 55.8% | 4.4% | 25.8% | 7.8 |
+| E2 | logreg | none | 7 | 150 ms | 53.3% | 57.6% | 3.8% | 26.7% | 5.4 |
+| E2 | logreg | none | 9 | 200 ms | 54.3% | 59.1% | 3.5% | 27.7% | 4.3 |
+| E2 | svm | balanced | 1 | 0 ms | 59.4% | 55.4% | 36.5% | 8.3% | 74.2 |
+| E2 | svm | balanced | 3 | 50 ms | 60.9% | 57.0% | 35.3% | 8.5% | 44.2 |
+| E2 | svm | balanced | 5 | 100 ms | 62.6% | 58.9% | 34.0% | 8.8% | 30.8 |
+| E2 | svm | balanced | 7 | 150 ms | 64.4% | 60.9% | 33.1% | 9.3% | 22.6 |
+| E2 | svm | balanced | 9 | 200 ms | 66.1% | 62.8% | 32.4% | 10.1% | 19.1 |
+| E2 | svm | none | 1 | 0 ms | 55.0% | 58.9% | 5.3% | 24.8% | 21.5 |
+| E2 | svm | none | 3 | 50 ms | 56.2% | 60.4% | 4.7% | 25.4% | 10.7 |
+| E2 | svm | none | 5 | 100 ms | 57.6% | 62.4% | 4.1% | 26.2% | 6.7 |
+| E2 | svm | none | 7 | 150 ms | 59.1% | 64.4% | 3.7% | 27.0% | 5.0 |
+| E2 | svm | none | 9 | 200 ms | 60.1% | 66.1% | 3.4% | 27.8% | 3.4 |
+| E3 | logreg | balanced | 1 | 0 ms | 84.0% | 78.6% | 31.8% | 5.8% | 71.1 |
+| E3 | logreg | balanced | 3 | 50 ms | 84.6% | 79.5% | 30.6% | 6.0% | 38.6 |
+| E3 | logreg | balanced | 5 | 100 ms | 85.1% | 80.1% | 30.4% | 6.4% | 27.6 |
+| E3 | logreg | balanced | 7 | 150 ms | 85.9% | 81.2% | 29.8% | 6.8% | 23.3 |
+| E3 | logreg | balanced | 9 | 200 ms | 86.1% | 81.9% | 28.7% | 7.5% | 18.5 |
+| E3 | logreg | none | 1 | 0 ms | 82.5% | 83.7% | 10.0% | 13.7% | 33.7 |
+| E3 | logreg | none | 3 | 50 ms | 82.9% | 84.4% | 9.3% | 14.1% | 18.9 |
+| E3 | logreg | none | 5 | 100 ms | 83.1% | 85.0% | 8.8% | 14.9% | 14.5 |
+| E3 | logreg | none | 7 | 150 ms | 83.4% | 85.7% | 8.5% | 15.6% | 9.9 |
+| E3 | logreg | none | 9 | 200 ms | 83.3% | 85.9% | 8.4% | 16.3% | 8.7 |
+| E3 | svm | balanced | 1 | 0 ms | 86.0% | 82.4% | 24.7% | 6.7% | 56.1 |
+| E3 | svm | balanced | 3 | 50 ms | 86.9% | 83.4% | 24.3% | 6.8% | 29.2 |
+| E3 | svm | balanced | 5 | 100 ms | 87.5% | 84.2% | 23.6% | 7.2% | 20.1 |
+| E3 | svm | balanced | 7 | 150 ms | 87.5% | 84.4% | 23.8% | 7.8% | 14.8 |
+| E3 | svm | balanced | 9 | 200 ms | 87.6% | 84.8% | 23.8% | 8.4% | 13.7 |
+| E3 | svm | none | 1 | 0 ms | 83.1% | 84.5% | 9.8% | 13.9% | 42.0 |
+| E3 | svm | none | 3 | 50 ms | 83.6% | 85.4% | 9.2% | 14.4% | 19.3 |
+| E3 | svm | none | 5 | 100 ms | 83.8% | 86.0% | 8.3% | 14.9% | 11.7 |
+| E3 | svm | none | 7 | 150 ms | 83.9% | 86.5% | 7.9% | 15.6% | 9.4 |
+| E3 | svm | none | 9 | 200 ms | 83.5% | 86.6% | 7.5% | 16.6% | 7.4 |
+Traceback (most recent call last):
+  File "/root/g2/majority_vote.py", line 217, in <module>
+    figure(df, FIG / f"fig5_majority_vote{tag}.png")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/g2/majority_vote.py", line 164, in figure
+    from make_figures import COLORS, NAMES, TEXT_2, pct   # same colours and style as fig1 to fig4
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'make_figures'
