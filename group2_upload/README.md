@@ -1,13 +1,14 @@
 # Group 2: margin models (RBF SVM + logistic regression)
 
 EMG gesture classification on NinaPro DB2, Team Bath Smart Prosthetics (EMG Classification sub-team).
-Code and results by Pranshu Sheel (Brev). All results below were run on 25 Nov 2026 using the team's processed DB2 feature CSVs.
+Code and results by Pranshu Sheel. Benchmark and channel study run on 25 Nov 2026, majority voting run on 7 Dec 2026, all on the team's processed DB2 feature CSVs.
 
 ## What this does
 
 - **Benchmark:** logistic regression vs RBF SVM on S1 to S5, exercises E1, E2 and E3, each run with `class_weight` none and balanced.
 - **Cross-subject test:** train on S1 to S4, test on S5.
 - **Channel-count study (E1):** how accuracy changes with 8, 6, 4, 2 and 1 electrodes, which pair of electrodes works best, and whether smart placement beats an evenly spaced ring. This matters because the TBP hand will have far fewer than 8 electrodes.
+- **Majority voting:** smooths predictions by voting over the last N windows (N = 1, 3, 5, 7, 9), to cut short false triggers.
 
 Setup (same as the team V2 guide):
 - Train reps 1, 2, 4, 6. Test reps 3, 5. Rep 0 dropped (0.2% of windows).
@@ -26,8 +27,9 @@ Setup (same as the team V2 guide):
 | `run_all.py` | Full benchmark: within-subject and cross-subject. Resumable |
 | `channel_study.py` | Electrode-count and electrode-pair study on E1 |
 | `make_figures.py` | Summary table and the 4 figures from the results CSVs |
-| `results/` | Output CSVs and `summary_table.md` |
-| `figures/` | `fig1` to `fig4` and `confusion_matrices/` (one per run) |
+| `majority_vote.py` | Majority-vote smoothing over the last N windows, reusing the tuned settings from `run_all.py` |
+| `results/` | Output CSVs, `summary_table.md` and `majority_vote_summary.md` |
+| `figures/` | `fig1` to `fig5` and `confusion_matrices/` (one per run) |
 
 ## How to run
 
@@ -43,6 +45,7 @@ Setup (same as the team V2 guide):
    python run_all.py              # everything, about 40 minutes
    python channel_study.py        # about 10 minutes
    python make_figures.py         # table + figures
+   python majority_vote.py        # majority voting, needs run_all.py results first
    ```
    `run_all.py` saves each finished run straight away, so you can stop it with Ctrl+C and re-run to carry on.
    Other options: `--models logreg` (fast, logreg only), `--skip-cross` (within-subject only).
@@ -65,6 +68,8 @@ Full table with macro F1, false activations and timing: `results/summary_table.m
 2. **Cross-subject collapses:** training on S1 to S4 and testing on S5 gives 7 to 27%, just above chance, while S5 trained on itself gets about 71%. A real prosthesis will need per-user calibration.
 3. **class_weight balanced is a trade-off:** balanced accuracy goes up 3 to 5 points, but rest false-activation rises from about 5 to 10% to 25 to 50% (the hand moves on its own), while move->rest falls from about 14 to 25% to 4 to 8%. Which is better depends on what is safer for the user.
 4. **Electrode count matters a lot (E1, logistic regression):** 8 electrodes 62%, best 4 50%, best 2 33%, best 1 21%. With SVM, 2 electrodes give 35 to 38%. Every subject's best pair is different (best shared pair: electrodes 1 + 3). Smart placement of 4 beats an evenly spaced ring by only about 3 points.
+
+5. **Majority voting cuts twitches, not sustained errors (SVM, balanced, mean over S1 to S5 and E1 to E3):** voting over the last 9 windows (adds 200 ms delay) raises balanced accuracy from 72.1% to 76.3% and cuts false triggers from 74.5 to 18.8 per minute, but rest false-activation only falls from 32.8% to 29.1% and move->rest rises from 6.9% to 8.8%. Most false activations are sustained rather than one-off windows. Full table: `results/majority_vote_summary.md`.
 
 ## Limitations
 
